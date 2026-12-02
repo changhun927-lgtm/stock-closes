@@ -6,7 +6,7 @@ SPY
 QQQM
 KRW=X  # 원/달러
 # 보유 (12/01 기존 종목 전량 매도 — 규칙 매수 체결되면 추가)
-# 후보 (12/01 기준 상위 15)
+# 후보 (12/01 기준 15위, 섹터 한도 없이 점수 순)
 FRO
 INSW
 HNGE
@@ -17,8 +17,8 @@ APA
 PSX
 PTGX
 CNQ
+DINO
+PBF
 HPE
+SHEL
 SEZL
-RELY
-SLAB
-BB
