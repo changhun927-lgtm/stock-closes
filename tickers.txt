@@ -5,24 +5,20 @@ SPY
 ^NDX   # 나스닥100 (손절 보류 조건)
 QQQM
 KRW=X  # 원/달러
-# 보유 (기존 정리 종목, 12/1 매도 예정)
-NVDA
-ORCL
-GOOGL
-AMZN
-# 후보 (11/24 기준 상위 15)
-HNGE
+# 보유 (12/01 기존 종목 전량 매도 — 규칙 매수 체결되면 추가)
+# 후보 (12/01 기준 상위 15)
 FRO
 INSW
-OSCR
+HNGE
+EQNR
 VLO
+SU
 APA
-PTGX
-PBF
-DINO
 PSX
-ZETA
-ELF
-SN
-CRWD
-PANW
+PTGX
+CNQ
+HPE
+SEZL
+RELY
+SLAB
+BB
