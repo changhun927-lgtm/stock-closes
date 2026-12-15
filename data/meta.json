@@ -1,10 +1,8 @@
 {
- "updated_utc": "2026-12-15T22:54:01Z",
+ "updated_utc": "2026-12-15T23:13:43Z",
  "market_date": "2026-12-15",
  "market_final": 1,
  "tickers": 20,
- "ok": 19,
- "missing": [
-  "EQNR"
- ]
+ "ok": 20,
+ "missing": []
 }
