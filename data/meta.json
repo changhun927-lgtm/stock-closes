@@ -1,10 +1,8 @@
 {
- "updated_utc": "2026-12-29T03:37:43Z",
+ "updated_utc": "2026-12-29T03:59:52Z",
  "market_date": "2026-12-28",
  "market_final": 1,
  "tickers": 20,
- "ok": 19,
- "missing": [
-  "SEZL"
- ]
+ "ok": 20,
+ "missing": []
 }
