@@ -1,10 +1,8 @@
 {
- "updated_utc": "2026-12-29T05:00:41Z",
- "market_date": "2026-12-28",
+ "updated_utc": "2026-12-29T23:01:59Z",
+ "market_date": "2026-12-29",
  "market_final": 1,
  "tickers": 23,
- "ok": 22,
- "missing": [
-  "ASND"
- ]
+ "ok": 23,
+ "missing": []
 }
