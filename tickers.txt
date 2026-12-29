@@ -3,22 +3,26 @@
 SPY
 ^GSPC  # S&P 500 (시장 필터)
 ^NDX   # 나스닥100 (손절 보류 조건)
-QQQM
+QQQM   # 가상 비교용 (실제 적립은 12/29부터 중단)
 KRW=X  # 원/달러
-# 보유 (12/01 기존 종목 전량 매도 — 규칙 매수 체결되면 추가)
-# 후보 (12/01 기준 15위, 섹터 한도 없이 점수 순)
-FRO
+SPYM   # 대기 자금 (S&P 500 ETF, 12/29부터)
+# 새 탑5 (12/28 종가 순위, 내 계좌·아버지 계좌 공통)
 INSW
-HNGE
-EQNR
-VLO
-SU
-APA
-PSX
-PTGX
-CNQ
-DINO
-PBF
+FRO
+KNSA
+ONC
 HPE
-SHEL
-SEZL
+# 매도 예정 (내 계좌, 12/29 종가 MOC — 체결 확인 뒤 지움)
+HNGE
+PTGX
+# 후보 (12/28 기준 15위 중 위에 없는 종목, 섹터 한도 없이 점수 순)
+PSX
+VLO
+APA
+PBF
+SU
+DINO
+ASND
+EOG
+CVX
+COP
