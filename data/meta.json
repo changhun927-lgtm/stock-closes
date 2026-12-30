@@ -1,8 +1,10 @@
 {
- "updated_utc": "2026-12-29T23:01:59Z",
- "market_date": "2026-12-29",
- "market_final": 1,
+ "updated_utc": "2026-12-30T01:50:46Z",
+ "market_date": "2026-12-30",
+ "market_final": null,
  "tickers": 23,
- "ok": 23,
- "missing": []
+ "ok": 22,
+ "missing": [
+  "SPY"
+ ]
 }
